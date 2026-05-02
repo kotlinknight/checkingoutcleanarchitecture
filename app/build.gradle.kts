@@ -64,13 +64,13 @@ dependencies {
     implementation(libs.hilt.navigation.compose)
 
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
-    implementation("com.squareup.retrofit2:converter-gson:2.11.0") // Or use converter-moshi / kotlinx-serialization
-    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0") // Highly recommended for debugging API calls
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
     // 3. Room (Local Database)
-//    implementation("androidx.room:room-runtime:2.6.1")
-//    implementation("androidx.room:room-ktx:2.6.1") // Coroutines/Flow support for Room
-//    ksp("androidx.room:room-compiler:2.6.1")
+    implementation("androidx.room:room-runtime:2.6.1")
+    implementation("androidx.room:room-ktx:2.6.1")
+    ksp("androidx.room:room-compiler:2.6.1")
 
     // 4. Compose Navigation
     implementation("androidx.navigation:navigation-compose:2.7.7")
